@@ -12,7 +12,7 @@
 
     "details": {
         "name":                "dev.cajeta.gossip",
-        "version":             "0.1.7",
+        "version":             "0.1.8",
         "description":         "SWIM-style cluster membership and epidemic dissemination over cajeta.io.net UDP",
         "license":             "Apache-2.0",
         "authors":             ["Julian Klappenbach"],
